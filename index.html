@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pallavi R | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+/* LAVENDER BACKGROUND */
+body{
+background:linear-gradient(135deg,#f3e8ff,#e9d5ff,#ede9fe);
+color:#1e1b4b;
+}
+
+/* HEADER */
+header{
+position:fixed;
+width:100%;
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(8px);
+padding:15px 0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:35px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:#1e1b4b;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#1e3a8a;
+}
+
+/* SECTIONS */
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:120px 10%;
+text-align:center;
+}
+
+/* HOME */
+.profile-img{
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid #1e3a8a;
+box-shadow:0 15px 35px rgba(30,58,138,0.2);
+margin-bottom:25px;
+}
+
+.home-content h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.home-content span{
+color:#1e3a8a;
+font-weight:600;
+}
+
+.home-content p{
+font-size:18px;
+margin-top:10px;
+}
+
+/* SECTION CARDS */
+.about,.skills,.education,.projects,.social{
+background:white;
+border-radius:20px;
+margin:40px 5%;
+box-shadow:0 8px 25px rgba(30,58,138,0.08);
+}
+
+/* CARDS */
+.skills-list, .project-list{
+display:flex;
+gap:25px;
+margin-top:25px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill-card, .project-card{
+background:#f5f3ff;
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+width:260px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.skill-card:hover, .project-card:hover{
+transform:translateY(-8px);
+background:#e0e7ff;
+box-shadow:0 15px 25px rgba(30,58,138,0.15);
+}
+
+.edu-box{
+background:#f5f3ff;
+padding:20px;
+border-radius:15px;
+margin:15px 0;
+width:300px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* NAVY BUTTONS */
+.social-buttons{
+margin-top:20px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.social-buttons a{
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:500;
+background:#1e3a8a;
+transition:0.3s;
+}
+
+.social-buttons a:hover{
+background:#0f172a;
+transform:scale(1.1);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+color:#1e1b4b;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.home-content h1{
+font-size:28px;
+}
+.profile-img{
+width:180px;
+height:180px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#social">Social</a>
+</nav>
+</header>
+
+<section id="home">
+
+<img src="C:\Users\Lenovo\Documents\IMG-20260301-WA0009.jpg" class="profile-img" alt="Profile Photo">
+
+<div class="home-content">
+<h1>Hello, I'm <span>Pallavi R</span></h1>
+<p>I am a <span id="typing"></span></p>
+</div>
+
+</section>
+
+<section class="about" id="about">
+<h2>About Me</h2>
+<p style="max-width:600px;margin-top:15px;">
+I am a dedicated BCA student learning Web Development and Python programming.
+I enjoy building modern and responsive websites.
+My goal is to become a professional Software Developer.
+</p>
+</section>
+
+<section class="skills" id="skills">
+<h2>My Skills</h2>
+<div class="skills-list">
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+<div class="skill-card">C</div>
+<div class="skill-card">C++</div>
+<div class="skill-card">Python</div>
+<div class="skill-card">Database</div>
+<div class="skill-card">Java</div>
+</div>
+</section>
+
+<section class="education" id="education">
+<h2>My Education</h2>
+
+<div class="edu-box">
+<h3>BCA</h3>
+<p>Vidyavahini First Grade College</p>
+<p>2024 - 2027</p>
+</div>
+
+<div class="edu-box">
+<h3>PUC</h3>
+<p>Vidyanidhi PU College</p>
+<p>2022 - 2024</p>
+</div>
+
+<div class="edu-box">
+<h3>SSLC</h3>
+<p>Sree Siddaganga High School</p>
+</div>
+
+</section>
+
+<section class="projects" id="projects">
+<h2>My Projects</h2>
+
+<div class="project-list">
+<div class="project-card">
+<h3>Academic Projects</h3>
+<p>Major academic projects are currently in development.</p>
+<p><strong>Coming Soon...</strong></p>
+</div>
+
+<div class="project-card">
+<h3>Mini Programs</h3>
+<p>Small Python and Web mini programs will be uploaded soon.</p>
+<p><strong>Coming Soon...</strong></p>
+</div>
+</div>
+
+</section>
+
+<!-- SOCIAL -->
+<section class="social" id="social">
+<h2>Connect With Me</h2>
+
+<div class="social-buttons">
+<a href="https://www.instagram.com/pallavi_0006_?igsh=Njg1ejdvaTR4em10">Instagram</a>
+<a href="https://www.linkedin.com/in/pallavi-r-833a1b3b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+<a href="https://youtube.com/@pallavir4448?si=Shv5KJ423O2-gZ9U">YouTube</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Pallavi R | Portfolio Website
+</footer>
+
+<script>
+const texts=["Web Developer"];
+let count=0;
+let index=0;
+let currentText="";
+let letter="";
+
+(function type(){
+if(count===texts.length){count=0;}
+currentText=texts[count];
+letter=currentText.slice(0,++index);
+document.getElementById("typing").textContent=letter;
+if(letter.length===currentText.length){
+count++;
+index=0;
+setTimeout(type,1000);
+}else{
+setTimeout(type,100);
+}
+})();
+</script>
+
+</body>
+</html>
